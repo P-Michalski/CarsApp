@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "5p+qK8sB7SYJxYwMcKTtjOffGqM1Xm1otjhRsOGpdpQ=",
+  "Source": "Cars.API",
+  "BasePath": "_content/Cars.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

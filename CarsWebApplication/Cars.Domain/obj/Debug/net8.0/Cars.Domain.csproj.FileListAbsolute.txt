@@ -1,0 +1,11 @@
+C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\bin\Debug\net8.0\Cars.Domain.deps.json
+C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\bin\Debug\net8.0\Cars.Domain.dll
+C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\bin\Debug\net8.0\Cars.Domain.pdb
+C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\obj\Debug\net8.0\Cars.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\obj\Debug\net8.0\Cars.Domain.AssemblyInfoInputs.cache
+C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\obj\Debug\net8.0\Cars.Domain.AssemblyInfo.cs
+C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\obj\Debug\net8.0\Cars.Domain.csproj.CoreCompileInputs.cache
+C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\obj\Debug\net8.0\Cars.Domain.dll
+C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\obj\Debug\net8.0\refint\Cars.Domain.dll
+C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\obj\Debug\net8.0\Cars.Domain.pdb
+C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\obj\Debug\net8.0\ref\Cars.Domain.dll
