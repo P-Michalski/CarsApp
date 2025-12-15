@@ -9,16 +9,49 @@ import { CarDetails } from "./components/CarDetails";
 import { AddCar } from "./components/AddCar";
 import { NotFound } from "./components/NotFound";
 import { Home } from "./components/Home";
+import { Register } from "./components/Register";
+import { Login } from "./components/Login";
+import { ProtectedRoute } from "./ProtectedRoute";
 
 export const routes: RouteObject[] = [
   {
     path: "/",
     element: <App />,
     children: [
-      { index: true, element: <Home /> },
-      { path: "cars", element: <CarList /> },
-      { path: "cars/:id", element: <CarDetails /> },
-      { path: "add", element: <AddCar /> },
+      {
+        index: true,
+        element: (
+          <ProtectedRoute>
+            <Home />
+          </ProtectedRoute>
+        ),
+      },
+      { path: "register", element: <Register /> },
+      { path: "login", element: <Login /> },
+      {
+        path: "cars",
+        element: (
+          <ProtectedRoute>
+            <CarList />
+          </ProtectedRoute>
+        ),
+      },
+      {
+        path: "cars/:id",
+        element: (
+          <ProtectedRoute>
+            <CarDetails />
+          </ProtectedRoute>
+        ),
+      },
+      {
+        path: "add",
+        element: (
+          <ProtectedRoute>
+            <AddCar />
+          </ProtectedRoute>
+        ),
+      },
       { path: "not-found", element: <NotFound /> },
       { path: "*", element: <Navigate replace to="/not-found" /> },
     ],

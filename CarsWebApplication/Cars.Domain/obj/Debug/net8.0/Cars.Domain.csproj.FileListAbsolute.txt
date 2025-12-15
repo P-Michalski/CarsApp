@@ -9,3 +9,4 @@ C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\obj\Debug\net8.0\Cars
 C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\obj\Debug\net8.0\refint\Cars.Domain.dll
 C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\obj\Debug\net8.0\Cars.Domain.pdb
 C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\obj\Debug\net8.0\ref\Cars.Domain.dll
+C:\Users\pipi4\source\repos\CarsWebApplication\Cars.Domain\obj\Debug\net8.0\Cars.Domain.csproj.AssemblyReference.cache

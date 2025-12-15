@@ -1,41 +1,25 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using Cars.Domain;
+using Microsoft.AspNetCore.Identity;
 
 namespace Cars.Infrastructure {
     public class Seed {
-        public static async Task SeedData(DataContext context) {
-            if (context.Cars.Any()) return;
+        public static async Task SeedData(DataContext context, UserManager<AppUser> userManager) {
+            if (!userManager.Users.Any()) {
+                var users = new List<AppUser> {
+                    new AppUser{DisplayName = "Admin", UserName = "admin", Email = "admin@test.com" },
+                };
 
-            var cars = new List<Car>{
-                new Car{
-                    Brand = "Mazda",
-                    Model = "CX60",
-                    DoorsNumber = 5,
-                    LuggageCapacity = 570,
-                    EngineCapacity = 2488,
-                    FuelType = FuelType.Hybrid,
-                    ProductionDate = DateTime.UtcNow.AddMonths(-1),
-                    CarFuelConsumption = 18.1,
-                    BodyType = BodyType.SUV
-                },
-                new Car{
-                    Brand = "BMW",
-                    Model = "X5",
-                    DoorsNumber = 5,
-                    LuggageCapacity = 650,
-                    EngineCapacity = 2993,
-                    FuelType = FuelType.Diesel,
-                    ProductionDate = DateTime.UtcNow.AddMonths(-2),
-                    CarFuelConsumption = 9.5,
-                    BodyType = BodyType.SUV
-                },
-            };
+                foreach (var user in users) { 
+                    await userManager.CreateAsync(user, "Pa$$w0rd");
+                }
+            }
 
-            await context.Cars.AddRangeAsync(cars);
             await context.SaveChangesAsync();
         }
     }

@@ -18,7 +18,7 @@ Cars/*.local
 .idea
 .DS_Store
 *.suo
-*.ntvs*
+*.ntvs*r
 *.njsproj
 *.sln
 *.sw?
